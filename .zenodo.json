@@ -1,0 +1,8 @@
+{
+  "title": "blh-hbb-oneloop: one-loop corrections to h -> b bbar in the Bestest Little Higgs Model with couplings to all orders in v/f",
+  "upload_type": "software",
+  "description": "Numerical engine (Python) and one-loop calculation (Mathematica/FeynCalc) for the one-loop correction to the h b bbar coupling in the Bestest Little Higgs Model, in the gaugeless limit, with couplings to all orders in v/f. Includes the exported Feynman rules and the data of the paper.",
+  "creators": [{"name": "Cisneros-Pérez, T.", "affiliation": "Universidad Michoacana de San Nicolás de Hidalgo"}],
+  "license": "MIT",
+  "keywords": ["little Higgs", "Bestest Little Higgs", "Higgs couplings", "one-loop", "renormalization", "h -> b bbar"]
+}

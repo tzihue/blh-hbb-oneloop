@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.mx
+mathematica/vertices_v10_resultados.m
+.DS_Store
